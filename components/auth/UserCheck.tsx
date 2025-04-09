@@ -45,16 +45,11 @@ export default function UserCheck() {
      * It also checks if the user is banned and handles blocked users.
      */
     useEffect(() => {
-        if (!session?.user) return;
+        const email = session?.user?.email; // Destructure email outside the effect
 
-        const { email } = session.user;
+        if (!email) return;
 
         const fetchData = async () => {
-            if (!email) {
-                console.error("Email is required but was null or undefined.");
-                return;
-            }
-        
             try {
                 const userData = await getUserByEmail(email);
                 if (userData.status === 404) {
@@ -72,7 +67,7 @@ export default function UserCheck() {
                 setUsernameRequired(true);
             }
         };
-         
+
         fetchData();
     }, [session?.user?.email]);
 
