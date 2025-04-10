@@ -438,11 +438,11 @@ export default function Sidebar() {
                 onChange={(e) => setFriendName(e.target.value)}
               />
               {filteredUsers.length > 0 && (
-                <ul className="bg-gray-100 p-2 rounded-md max-h-40 overflow-y-auto">
+                <ul className="bg-gray-100 dark:bg-dark-200 p-2 rounded-md max-h-40 overflow-y-auto">
                   {filteredUsers.map((user) => (
                     <li
                       key={user.id}
-                      className="p-2 hover:bg-gray-200 cursor-pointer flex justify-between items-center"
+                      className="p-2 dark:bg-dark-200 hover:bg-gray-200 dark:hover:bg-dark-100 cursor-pointer flex justify-between items-center"
                       onClick={() => setFriendName(user.username)}
                     >
                       <div className="flex items-center gap-3 transition-transform duration-200 hover:scale-110 active:scale-90">
@@ -477,7 +477,7 @@ export default function Sidebar() {
         <ThemeToggle/>
       </div>
       <div className="flex-1 flex flex-col justify-center items-center border-b pb-4">
-        <h2 className="text-lg font-semibold">Pending Friend Requests</h2>
+        <h2 className="text-lg font-semibold dark:text-customWhite-100">Pending Friend Requests</h2>
         {pendingRequests.length > 0 ? (
           <ScrollArea className="w-full max-h-60 overflow-y-auto">
             <ul className="mt-2 w-full">
@@ -505,7 +505,7 @@ export default function Sidebar() {
                           )
                         }
                       />
-                      <span className="text-md font-medium">
+                      <span className=" dark:text-customWhite-100 text-md font-medium">
                         {user.username}
                       </span>
                     </div>
@@ -524,12 +524,12 @@ export default function Sidebar() {
             </ul>
           </ScrollArea>
         ) : (
-          <p className="text-gray-500">No pending requests</p>
+          <p className="text-gray-500 dark:text-gray-400">No pending requests</p>
         )}
         {isAdmin && (
                 <Link
                     href="/moderation"
-                    className="flex items-center space-x-2 p-2 hover:bg-gray-100 rounded-lg"
+                    className="flex items-center space-x-2 p-2 hover:bg-gray-100 dark:hover:bg-gray-600 rounded-lg dark:text-customWhite-100"
                 >
                     <svg
                         xmlns="http://www.w3.org/2000/svg"
