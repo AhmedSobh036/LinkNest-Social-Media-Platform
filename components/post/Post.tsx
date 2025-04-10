@@ -501,10 +501,13 @@ export default function Post({ title, username, description, tags, comments, lik
               active:scale-95 
               bg-white-200 dark:bg-dark-100 
               text-gray-400 dark:text-white-100
-                ${isLiked ? 'bg-blue-200 text-dark-200 dark:bg-blue-400' : 'bg-gray-100 text-dark-200'} hover:bg-blue-200`}
+              ${isLiked ? 'bg-blue-200 text-dark-200 dark:bg-blue-400' : 'bg-gray-100 text-dark-400'} 
+              hover:bg-blue-200 
+              shadow-md hover:shadow-lg focus:shadow-lg 
+              ${isLoading ? 'cursor-not-allowed' : ''}`}
             disabled={isLoading}
           >
-            {isLiked ? <FaThumbsUp className="text-blue-600" /> : <FaRegThumbsUp />} 
+            {isLiked ? <FaThumbsUp className="text-blue-600" /> : <FaRegThumbsUp />}
             <span>{likeCount} {likeCount === 1 ? 'Like' : 'Likes'}</span>
           </button>
           {/* Comment Dialog */}    
