@@ -126,7 +126,7 @@ export default function ChatList() {
   }, [currentUser, socket, activeChatFriend]);
 
   return (
-    <aside className="bg-white shadow-md p-4 rounded-md h-[calc(100vh-120px)] overflow-y-auto">
+    <aside className="bg-white dark:bg-dark-200 shadow-md p-4 rounded-md h-[calc(100vh-120px)] overflow-y-auto">
       <Tabs defaultValue="friends">
         <TabsList className="flex gap-4">
           <TabsTrigger value="friends">Friends</TabsTrigger>
@@ -134,7 +134,7 @@ export default function ChatList() {
         </TabsList>
 
         <TabsContent value="friends">
-          <h2 className="text-lg font-semibold mb-4">Friends</h2>
+          <h2 className="text-lg font-semibold mb-4 dark:text-customWhite-100">Friends</h2>
           <ScrollArea className="w-full max-h-120 overflow-y-auto">
             <FriendsList 
               unreadMessages={unreadMessages}
@@ -148,7 +148,7 @@ export default function ChatList() {
         </TabsContent>
 
         <TabsContent value="groupChats">
-          <h2 className="text-lg font-semibold mb-4">Group Chats</h2>
+          <h2 className="text-lg font-semibold mb-4 dark:text-customWhite-100">Group Chats</h2>
           <ScrollArea className="w-full max-h-120 overflow-y-auto">
             <GroupChatsList 
               router={router}

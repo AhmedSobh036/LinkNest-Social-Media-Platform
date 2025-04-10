@@ -38,7 +38,7 @@ const HoverCardComponent = ({
           </div>
         </HoverCardTrigger>
 
-        <HoverCardContent className="w-64 p-4 bg-white rounded-lg shadow-lg border border-gray-200">
+        <HoverCardContent className="w-64 p-4 bg-white dark:bg-dark-300 rounded-lg shadow-lg border border-gray-200 dark:border-gray-500">
           <div className="flex items-center space-x-3">
             <Image
               src={image || "/defaultProfilePic.png"}
@@ -50,7 +50,7 @@ const HoverCardComponent = ({
 
             <div className="flex flex-col">
               <span className="font-semibold">@{username}</span>
-              <p className="text-sm text-gray-500">
+              <p className="text-sm text-gray-500 dark:text-customWhite-300">
                 {description || "No description"}
               </p>
             </div>

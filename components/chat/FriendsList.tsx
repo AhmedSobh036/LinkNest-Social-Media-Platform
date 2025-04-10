@@ -50,7 +50,7 @@ const FriendsList = ({ unreadMessages, setUnreadMessages, currentUser, router, f
     <div className="flex flex-col space-y-2">
       {friends.length > 0 ? (
         friends.map((user, index) => (
-          <div key={`${index}`} className="bg-gray-100 mt-6 rounded-md shadow-md">
+          <div key={`${index}`} className="bg-gray-100 dark:bg-dark-300 mt-6 rounded-md shadow-md">
             <div className="relative flex items-center justify-between p-2 rounded-md">
               {unreadMessages[user.username]?.count > 0 && (
                 <Badge variant="destructive" className="absolute top-0 right-0 -mr-0">
@@ -67,7 +67,7 @@ const FriendsList = ({ unreadMessages, setUnreadMessages, currentUser, router, f
                     height={40}
                     className="rounded-full border"
                   />
-                  <p className="text-sm font-medium">{user.username}</p>
+                  <p className="text-sm font-medium dark:text-customWhite-100">{user.username}</p>
                 </div>
               </Link>
 
@@ -80,13 +80,13 @@ const FriendsList = ({ unreadMessages, setUnreadMessages, currentUser, router, f
 
             <div className="flex-1 ml-6 pb-2">
               {unreadMessages?.[user.username]?.message ? (
-                <span className="text-xs text-gray-500" onClick={() => openChat(user.username, currentUser)}>
+                <span className="text-xs text-gray-500 dark:text-customWhite-300" onClick={() => openChat(user.username, currentUser)}>
                   {unreadMessages[user.username].message.length > 30
                     ? unreadMessages[user.username].message.substring(0, 30) + "..."
                     : unreadMessages[user.username].message}
                 </span>
               ) : (
-                <span className="text-xs text-black-800">Chat with this person!</span>
+                <span className="text-xs text-black-800 dark:text-customWhite-300">Chat with this person!</span>
               )}
             </div>
           </div>

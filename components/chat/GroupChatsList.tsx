@@ -364,18 +364,18 @@ const GroupChatsList = ({ currentUser, router }: GroupChatsListProps) => {
 
           {/* Filtered Friends List (Appears dynamically as you type) */}
           {searchTerm && (
-            <ul className="bg-gray-100 p-2 rounded-md max-h-40 overflow-y-auto">
+            <ul className="bg-gray-100 p-2 rounded-md max-h-40 overflow-y-auto dark:bg-dark-100">
               {filteredFriends.length > 0 ? (
                 filteredFriends.map((friend) => (
                   <li
                     key={friend.id}
-                    className={`p-2 hover:bg-gray-200 cursor-pointer flex justify-between items-center 
+                    className={`p-2 hover:bg-gray-200 dark:hover:bg-dark-200 cursor-pointer flex justify-between items-center 
                       ${selectedFriends.includes(friend) ? "bg-gray-300" : ""}`}
                     onClick={() => handleFriendSelect(friend)} // Select/deselect friend on click
                   >
                     <div
                       key={friend.id}
-                      className={`flex items-center gap-3 cursor-pointer p-2 hover:bg-gray-200 transition-transform duration-200 hover:scale-105 active:scale-90 rounded-md `}
+                      className={`flex items-center gap-3 cursor-pointer p-2 transition-transform duration-200 hover:scale-105 active:scale-90 rounded-md `}
                     >
                       <Image
                         src={friend.image}
@@ -421,7 +421,7 @@ const GroupChatsList = ({ currentUser, router }: GroupChatsListProps) => {
           <div className="flex gap-4 mt-4">
             <Button
               onClick={handleNevermind}
-              className="flex-1 bg-gray-300 text-black rounded-md hover:bg-gray-400 transition-all duration-200"
+              className="flex-1 bg-gray-300 dark:bg-gray-500 text-black dark:text-white rounded-md hover:bg-gray-400 dark:hover:bg-gray-600 transition-all duration-200"
             >
               Nevermind
             </Button>
@@ -434,13 +434,13 @@ const GroupChatsList = ({ currentUser, router }: GroupChatsListProps) => {
 
       {/* Group Chats List */}
       <div className="mt-6">
-        <h2 className="text-lg font-semibold mb-4">Your Group Chats:</h2>
+        <h2 className="text-lg font-semibold mb-4 dark:text-customWhite-100">Your Group Chats:</h2>
         <div className="flex flex-col space-y-4">
           {groupChats.length > 0 && groupChats ? (
             groupChats.map((group) => (
               <div
                 key={group.id}
-                className="bg-gray-100 mt-6 rounded-md shadow-md"
+                className="bg-gray-100 mt-6 rounded-md shadow-md dark:bg-dark-300"
               >
                 <div className="relative flex items-center justify-between p-2 rounded-md">
                   <div className="flex items-center space-x-2">
@@ -449,7 +449,7 @@ const GroupChatsList = ({ currentUser, router }: GroupChatsListProps) => {
                       <AvatarFallback>{group.name.charAt(0).toUpperCase()}</AvatarFallback>
                     </Avatar>
                     {/* Group name */}
-                    <p className="text-sm font-medium">{group.name}</p>
+                    <p className="text-sm font-medium dark:text-customWhite-100">{group.name}</p>
                   </div>
 
                   {/* Badge for unread messages */}
@@ -469,13 +469,13 @@ const GroupChatsList = ({ currentUser, router }: GroupChatsListProps) => {
 
                 <div className="flex-1 ml-6 pb-2">
                   {unreadMessages?.[group.id]?.message ? (
-                    <span className="text-xs text-gray-500">
+                    <span className="text-xs text-gray-500 dark:text-customWhite-300">
                       {unreadMessages[group.id].message.length > 30
                         ? unreadMessages[group.id].message.substring(0, 30) + "..."
                         : unreadMessages[group.id].message}
                     </span>
                   ) : (
-                    <span className="text-xs text-black-800">Chat with this Group!</span>
+                    <span className="text-xs text-black-800 dark:text-customWhite-300">Chat with this Group!</span>
                   )}
                 </div>
               </div>
