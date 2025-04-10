@@ -564,7 +564,7 @@ export default function ProfilePage({ user }: { user: string }) {
 
   let profileContent = null;
   if (userData) profileContent = (
-    <div className="w-full h-full mx-auto bg-white border border-gray-300 shadow-sm rounded-lg overflow-auto custom-scrollbar">
+    <div className="w-full h-full mx-auto bg-white dark:bg-dark-100 border border-gray-300 dark:border-gray-600 shadow-sm rounded-lg overflow-auto custom-scrollbar">
       <div className="w-full h-32 bg-gray-300 relative">
         <Image
           src={userData.data.background || userData.data.image}
@@ -612,7 +612,7 @@ export default function ProfilePage({ user }: { user: string }) {
         <div className="mt-8 flex justify-between items-center">
           <div>
             <div className="flex items-center justify-between">
-              <p className="text-lg font-bold">{userData.data.name}</p>
+              <p className="text-lg font-bold dark:text-customWhite-100">{userData.data.name}</p>
               {userData.data.email === email && (
                 <Link href="/createpost">
                   <div className="px-4 py-0 bg-blue-500 text-white text-sm rounded-full ml-4">
@@ -621,9 +621,9 @@ export default function ProfilePage({ user }: { user: string }) {
                 </Link>
               )}
             </div>
-            <p className="text-gray-500">@{userData.data.username}</p>
+            <p className="text-gray-500 dark:text-gray-400">@{userData.data.username}</p>
             <br />
-            <p className="text-gray-700">{userData.data.description}</p>
+            <p className="text-gray-700 dark:text-customWhite-300">{userData.data.description}</p>
           </div>
           {userData.data.email === email ? (
             <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
@@ -725,15 +725,15 @@ export default function ProfilePage({ user }: { user: string }) {
         </div>
 
         <div className="mt-3 flex space-x-6 text-gray-500 text-sm">
-          <p>
-            <span className="font-bold text-black">{postsCount}</span>
+          <p className="dark:text-gray-300">
+            <span className="font-bold text-black dark:text-customWhite-300">{postsCount}</span>
             {postsCount === 1 || postsCount === 0 ? " Post" : " Posts"}
           </p>
           <p 
-            className="cursor-pointer hover:underline"
+            className="cursor-pointer hover:underline dark:text-gray-300"
             onClick={() => setIsFriendsDialogOpen(true)}
           >
-            <span className="font-bold text-black">{friendsCount}</span>
+            <span className="font-bold text-black dark:text-customWhite-300">{friendsCount}</span>
             {friendsCount === 1 || friendsCount === 0 ? " Friend" : " Friends"}
           </p>
 
@@ -834,7 +834,7 @@ export default function ProfilePage({ user }: { user: string }) {
           </div>
 
           {/* Desktop Layout */}
-          <div className="hidden md:grid grid-cols-[300px_1fr_300px] gap-6 p-6 h-[calc(100vh-4rem)] overflow-hidden">
+          <div className="hidden md:grid grid-cols-[300px_1fr_300px] gap-6 p-6 h-[calc(100vh-4rem)] overflow-hidden dark:bg-dark-100">
             <div className="w-full max-h-[calc(100vh-3rem)] overflow-y-auto">
               <Sidebar />
             </div>
