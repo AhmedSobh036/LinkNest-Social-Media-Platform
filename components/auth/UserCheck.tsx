@@ -261,8 +261,8 @@ export default function UserCheck() {
                     onClick={() => setActiveTab('user')}
                     className={`flex-1 px-4 py-2 rounded-md transition-all ease-in-out duration-300 ${
                         activeTab === 'user' 
-                            ? 'bg-blue-400 hover:bg-blue-500 dark:bg-blue-500 dark:hover:bg-blue-400 text-white-200' 
-                            : 'bg-gray-200 dark:bg-gray-500 hover:bg-gray-300 dark:hover:bg-gray-400 dark:text-white-200'
+                            ? 'bg-blue-400 hover:bg-blue-500 dark:bg-blue-500 dark:hover:bg-blue-400 text-customWhite-200' 
+                            : 'bg-gray-200 dark:bg-gray-500 hover:bg-gray-300 dark:hover:bg-gray-400 dark:text-customWhite-200'
                     }`}
                 >
                     Posts
@@ -271,8 +271,8 @@ export default function UserCheck() {
                     onClick={() => setActiveTab('bluesky')}
                     className={`flex-1 px-4 py-2 rounded-md transition-all ease-in-out duration-300 ${
                         activeTab === 'bluesky' 
-                            ? 'bg-blue-400 hover:bg-blue-500 dark:bg-blue-500 dark:hover:bg-blue-400 text-white-200' 
-                            : 'bg-gray-200 dark:bg-gray-500 hover:bg-gray-300 dark:hover:bg-gray-400 dark:text-white-200'
+                            ? 'bg-blue-400 hover:bg-blue-500 dark:bg-blue-500 dark:hover:bg-blue-400 text-customWhite-200' 
+                            : 'bg-gray-200 dark:bg-gray-500 hover:bg-gray-300 dark:hover:bg-gray-400 dark:text-customWhite-200'
                     }`}
                 >
                     Bluesky
@@ -281,8 +281,8 @@ export default function UserCheck() {
                     onClick={() => setActiveTab('news')}
                     className={`flex-1 px-4 py-2 rounded-md transition-all ease-in-out duration-300 ${
                         activeTab === 'news' 
-                            ? 'bg-blue-400 hover:bg-blue-500 dark:bg-blue-500 dark:hover:bg-blue-400 text-white-200' 
-                            : 'bg-gray-200 dark:bg-gray-500 hover:bg-gray-300 dark:hover:bg-gray-400 dark:text-white-200'
+                            ? 'bg-blue-400 hover:bg-blue-500 dark:bg-blue-500 dark:hover:bg-blue-400 text-customWhite-200' 
+                            : 'bg-gray-200 dark:bg-gray-500 hover:bg-gray-300 dark:hover:bg-gray-400 dark:text-customWhite-200'
                     }`}
                 >
                     News

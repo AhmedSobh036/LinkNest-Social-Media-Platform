@@ -70,7 +70,7 @@ export default {
           800: "#262626",
           900: "#171717",
         },
-        white: {
+        customWhite: {
           100: "#ffffff", // pure white
           200: "#f8f8f8", // slightly off-white
           300: "#e8e8e8", // light grayish white

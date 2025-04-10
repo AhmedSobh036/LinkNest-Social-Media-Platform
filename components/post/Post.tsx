@@ -395,7 +395,7 @@ export default function Post({ title, username, description, tags, comments, lik
                   />
                 </div>
               )}
-              <p className="font-bold dark:text-white-100">{username}</p>
+              <p className="font-bold dark:text-customWhite-100">{username}</p>
             </div>
           </Link>
           {/* Conditional delete button for the post's author */}
@@ -490,7 +490,7 @@ export default function Post({ title, username, description, tags, comments, lik
         </Dialog>
 
         {/* Post Description and Tags */}
-        <p className="mt-2 font-semibold dark:text-white-200">{title}</p>
+        <p className="mt-2 font-semibold dark:text-customWhite-200">{title}</p>
         <p className="text-gray-500 dark:text-gray-300">{description}</p>
         <p className="text-blue-500 text-sm mt-2">{tags.join(' ')}</p>
         {/* Post Action Buttons */}
@@ -499,8 +499,8 @@ export default function Post({ title, username, description, tags, comments, lik
             onClick={handleToggleLike}
             className={`flex items-center space-x-2 px-3 py-1 rounded-md text-sm transition-transform duration-200 hover:scale-105 
               active:scale-95 
-              bg-white-200 dark:bg-dark-100 
-              text-gray-400 dark:text-white-100
+              bg-customWhite-200 dark:bg-dark-100 
+              text-gray-400 dark:text-customWhite-100
               ${isLiked ? 'bg-blue-200 text-dark-200 dark:bg-blue-400' : 'bg-gray-100 text-dark-400'} 
               hover:bg-blue-200 
               shadow-md hover:shadow-lg focus:shadow-lg 
@@ -521,7 +521,7 @@ export default function Post({ title, username, description, tags, comments, lik
               }
           }}>
             <DialogTrigger asChild>
-              <Button variant="outline" className="flex items-center bg-white-200 dark:bg-dark-100 text-gray-800 dark:text-white-100 space-x-2 px-3 py-1 rounded-md transition-transform duration-200 hover:scale-105 active:scale-95">
+              <Button variant="outline" className="flex items-center bg-customWhite-200 dark:bg-dark-100 text-gray-800 dark:text-customWhite-100 space-x-2 px-3 py-1 rounded-md transition-transform duration-200 hover:scale-105 active:scale-95">
                 <FaRegComment />
                 <span>Comment</span>
               </Button>
@@ -546,8 +546,8 @@ export default function Post({ title, username, description, tags, comments, lik
                       <div className="min-w-0 flex-1">
                       <div className="flex items-center justify-between">
                       <Link key={index} href={`/profile/${encodeURIComponent(comment.username)}`}>
-                        <p className="font-bold text-sm text-gray-900 dark:text-white-100 transition-transform duration-200 hover:scale-105 active:scale-95">
-                          {comment.username} <span className="text-gray-500 dark:text-white-100 text-xs"> {comment.justNow ? "Just now" : new Date(comment.date).toLocaleString()}</span>
+                        <p className="font-bold text-sm text-gray-900 dark:text-customWhite-100 transition-transform duration-200 hover:scale-105 active:scale-95">
+                          {comment.username} <span className="text-gray-500 dark:text--100 text-xs"> {comment.justNow ? "Just now" : new Date(comment.date).toLocaleString()}</span>
                         </p>
                       </Link>
                         {sessionUsername === comment.username && (
@@ -557,8 +557,8 @@ export default function Post({ title, username, description, tags, comments, lik
                           </button>
                         )}
                       </div>
-                        <p className="text-gray-700 dark:text-white-300 break-words whitespace-pre-wrap">{comment.comment}</p>
-                        <div className="flex items-center space-x-3 mt-1 text-gray-500 dark:text-white-100 text-sm">
+                        <p className="text-gray-700 dark:text-customWhite-300 break-words whitespace-pre-wrap">{comment.comment}</p>
+                        <div className="flex items-center space-x-3 mt-1 text-gray-500 dark:text-customWhite-100 text-sm">
                           <button 
                               onClick={() => handleCommentLike(index, comment.likedBy.includes(sessionUsername))}
                               className={`flex items-center space-x-1 hover:text-gray-700 dark:hover:text-gray-300 ${
@@ -613,7 +613,7 @@ export default function Post({ title, username, description, tags, comments, lik
           </Dialog>
           <button
             onClick={() => setShowReportDialog(true)}
-            className="text-gray-400 dark:text-white-100 hover:text-red-500 dark:hover:text-red-500 text-sm transition-colors duration-200"
+            className="text-gray-400 dark:text-customWhite-100 hover:text-red-500 dark:hover:text-red-500 text-sm transition-colors duration-200"
           >
             Report
           </button>
