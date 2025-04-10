@@ -533,7 +533,7 @@ export default function Post({ title, username, description, tags, comments, lik
               <div className="space-y-4 max-h-[400px] overflow-y-auto pr-2">
                 {postComments.length > 0 ? (
                   postComments.map((comment, index) => (
-                    <div key={index} className="flex items-start space-x-3 p-3 rounded-lg border border-gray-200 bg-gray-50">
+                    <div key={index} className="flex items-start space-x-3 p-3 rounded-lg border border-gray-200 dark:border-dark-500 bg-white dark:bg-dark-200">
                       <Link key={index} href={`/profile/${encodeURIComponent(comment.username)}`}>
                         <Image
                           src={comment.profilePicture || defaultImageUrl}
@@ -546,8 +546,8 @@ export default function Post({ title, username, description, tags, comments, lik
                       <div className="min-w-0 flex-1">
                       <div className="flex items-center justify-between">
                       <Link key={index} href={`/profile/${encodeURIComponent(comment.username)}`}>
-                        <p className="font-bold text-sm text-gray-900 transition-transform duration-200 hover:scale-105 active:scale-95">
-                          {comment.username} <span className="text-gray-500 text-xs"> {comment.justNow ? "Just now" : new Date(comment.date).toLocaleString()}</span>
+                        <p className="font-bold text-sm text-gray-900 dark:text-white-100 transition-transform duration-200 hover:scale-105 active:scale-95">
+                          {comment.username} <span className="text-gray-500 dark:text-white-100 text-xs"> {comment.justNow ? "Just now" : new Date(comment.date).toLocaleString()}</span>
                         </p>
                       </Link>
                         {sessionUsername === comment.username && (
@@ -557,11 +557,11 @@ export default function Post({ title, username, description, tags, comments, lik
                           </button>
                         )}
                       </div>
-                        <p className="text-gray-700 break-words whitespace-pre-wrap">{comment.comment}</p>
-                        <div className="flex items-center space-x-3 mt-1 text-gray-500 text-sm">
+                        <p className="text-gray-700 dark:text-white-300 break-words whitespace-pre-wrap">{comment.comment}</p>
+                        <div className="flex items-center space-x-3 mt-1 text-gray-500 dark:text-white-100 text-sm">
                           <button 
                               onClick={() => handleCommentLike(index, comment.likedBy.includes(sessionUsername))}
-                              className={`flex items-center space-x-1 hover:text-gray-700 ${
+                              className={`flex items-center space-x-1 hover:text-gray-700 dark:hover:text-gray-300 ${
                                   comment.likedBy.includes(sessionUsername) ? 'text-blue-600' : ''
                               }`}
                               disabled={isLoading}
@@ -574,7 +574,7 @@ export default function Post({ title, username, description, tags, comments, lik
                           </button>
                           <button 
                               onClick={() => handleReply(comment.username)}
-                              className="flex items-center space-x-1 hover:text-gray-700"
+                              className="flex items-center space-x-1 hover:text-gray-700 dark:hover:text-gray-300"
                           >
                               <BiReply /> <span>Reply</span>
                           </button>
