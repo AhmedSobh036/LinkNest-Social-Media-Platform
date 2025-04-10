@@ -485,7 +485,7 @@ export default function Sidebar() {
               {pendingRequests.map((user) => (
                 <li
                   key={user.id}
-                  className="flex justify-between items-center p-2 border-b"
+                  className="flex justify-between items-center p-2 border-b bg-gray-100 dark:bg-dark-300"
                 >
                   <Link
                     key={user.id}
