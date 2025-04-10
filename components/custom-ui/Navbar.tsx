@@ -71,10 +71,10 @@ const Navbar = () => {
     };
   
     return (
-      <nav className="bg-white shadow-md py-4 px-6 flex justify-between items-center">
+      <nav className="bg-white dark:bg-dark-200 shadow-md dark:shadow-xl py-4 px-6 flex justify-between items-center">
         <h1 className="text-2xl font-bold">
           <Link href="/" className="flex items-center">
-            <span className="text-black">Link</span>
+            <span className="text-black dark:text-white-100">Link</span>
             <span className="text-blue-500">Nest</span> 
             <span className="ml-2 transition-transform duration-200 hover:scale-110 active:scale-90"><House/></span>
           </Link>
@@ -96,8 +96,8 @@ const Navbar = () => {
                       className="rounded-full border border-gray-300"
                     />
                     <div className="flex flex-col">
-                      <p className="text-gray-700 font-medium">{name}</p>
-                      <p className="text-gray-500 text-sm">@{userName}</p>
+                      <p className="text-gray-700 dark:text-white-100 font-medium">{name}</p>
+                      <p className="text-gray-500 dark:text-white-300 text-sm">@{userName}</p>
                     </div>
                     <AlignJustify className="mb-3 transition-transform duration-200 hover:scale-110 active:scale-90" />
                   </div>
