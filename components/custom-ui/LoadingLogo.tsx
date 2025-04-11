@@ -6,7 +6,7 @@ type Props = {
 
 const LoadingLogo = ({size = 100}: Props) => {
   return (
-    <div className="absolute inset-0 flex justify-center items-center bg-black dark:bg-black bg-opacity-50 z-50">
+    <div className="absolute inset-0 flex justify-center items-center bg-black dark:bg-dark-100 bg-opacity-50 z-50">
       <Image 
         src="/temp-logo.svg"
         alt="Logo"
