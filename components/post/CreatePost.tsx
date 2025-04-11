@@ -240,13 +240,13 @@ const CreatePost = () => {
      */
     // Update the form container height
     const form = (
-        <div className="bg-white shadow-md rounded-lg p-8 flex items-center justify-center flex-grow overflow-auto h-[calc(100dvh-200px)]">
-            <div className="w-full max-w-2xl bg-gray-200 shadow-lg rounded-lg p-10">
-                <h1 className="text-3xl font-bold mb-6 text-center">Create a New Post</h1>
+        <div className="bg-white dark:bg-dark-200 shadow-md rounded-lg p-8 flex items-center justify-center flex-grow overflow-auto h-[calc(100dvh-200px)]">
+            <div className="w-full max-w-2xl bg-gray-200 dark:bg-dark-300 shadow-lg rounded-lg p-10">
+                <h1 className="text-3xl font-bold mb-6 text-center dark:text-customWhite-100">Create a New Post</h1>
             
                 <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
-                    <label className="block text-gray-700 font-semibold">Title:</label>
+                    <label className="block text-gray-700 font-semibold dark:text-customWhite-300">Title:</label>
                     <input
                         type="text"
                         value={title}
@@ -257,7 +257,7 @@ const CreatePost = () => {
                     </div>
             
                     <div>
-                    <label className="block text-gray-700 font-semibold">Description:</label>
+                    <label className="block text-gray-700 font-semibold dark:text-customWhite-300">Description:</label>
                     <textarea
                         value={text}
                         onChange={(e) => setText(e.target.value)}
@@ -267,7 +267,7 @@ const CreatePost = () => {
                     </div>
             
                     <div>
-                    <label className="block text-gray-700 font-semibold">Hashtags:</label>
+                    <label className="block text-gray-700 font-semibold  dark:text-customWhite-300">Hashtags:</label>
                     <input
                         type="text"
                         value={hashtags}
@@ -278,7 +278,7 @@ const CreatePost = () => {
                     </div>
                     {/* Upload Image/Video Section */}
                     <div className="w-full">
-                        <label className="block text-gray-700 font-semibold mb-2">Upload Image/Video:</label>
+                        <label className="block text-gray-700 font-semibold mb-2  dark:text-customWhite-300">Upload Image/Video:</label>
                         {/* 
                             The div below handles the file input click, drag-and-drop functionality, 
                             and displays a preview of the selected file (image or video).
@@ -371,7 +371,7 @@ const CreatePost = () => {
     );
 
     return (
-        <div className="min-h-[100dvh] bg-gray-100 text-gray-800">
+        <div className="min-h-[100dvh] bg-gray-100 dark:bg-dark-100 text-gray-800">
             {/* Mobile View Toggle Buttons */}
             <div className="md:hidden flex justify-between p-4 gap-4">
                 <button
