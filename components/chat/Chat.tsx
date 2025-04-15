@@ -633,8 +633,8 @@ export default function Chat() {
     });
   }
   const chatMainContent = (
-    <section className="relative flex flex-col bg-white shadow-md rounded-lg overflow-hidden">
-      <h1 className="text-lg font-semibold p-4">
+    <section className="relative flex flex-col bg-white dark:bg-dark-200 shadow-md rounded-lg overflow-hidden">
+      <h1 className="text-lg font-semibold p-4 dark:text-customWhite-100">
       {groupchatId && group ? (
         <div className="relative group flex items-center gap-2 hover:cursor-pointer">
           <Avatar className="w-10 h-10 rounded-full">
@@ -835,7 +835,7 @@ export default function Chat() {
               );
             })}
       </div>
-      <div className="p-4 bg-white shadow-md mt-auto">
+      <div className="p-4 bg-white dark:bg-dark-300 shadow-md mt-auto">
         <div className="flex flex-col space-y-2">
           {replyToMessage && (
             <div className="p-2 border-l-4 border-blue-500 bg-blue-50 rounded shadow-sm text-sm">
